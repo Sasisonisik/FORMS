@@ -1,0 +1,28 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #d4c8c8;
+  color: rgb(37, 34, 34);
+  & th,
+  & td {
+    border: 2px solid rgb(39, 85, 69);
+  }
+  & .trb th {
+    width: calc(60% / 4);
+  }
+  & .last td {
+    text-align: center;
+    & button {
+      background-color: #9728c4;
+      color: aliceblue;
+    }
+  }
+  & .green {
+    background-color: green;
+  }
+  & .red {
+    background-color: red;
+  }
+}

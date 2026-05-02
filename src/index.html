@@ -1,11 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/main.scss" />
     <title>Document</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th rowspan="2">Surname</th>
+        <th rowspan="2">Name</th>
+        <th colspan="4">Subjects</th>
+      </tr>
+      <tr class="trb">
+        <!-- <th></th>
+        <th></th> -->
+        <th>Math</th>
+        <th>Physics</th>
+        <th>English</th>
+        <th>IT</th>
+      </tr>
+      <tr class="last">
+        <td colspan="6">
+          <button class="open">Add</button>
+        </td>
+      </tr>
+    </table>
+    <div class="overlay closed">
+      <div class="modal">
+        <form class="addstud" action="">
+          <h2>Create student</h2>
+          <div class="FIO">
+            <div class="tein surname">
+              <label for="surname">Surname</label>
+              <input name="surname" id="surname" type="text" />
+            </div>
+            <div class="tein name">
+              <label for="name">Name</label>
+              <input name="name" id="name" type="text" />
+            </div>
+          </div>
+          <div class="subjects">
+            <div class="subselect">
+              <label for="math">Math</label>
+              <input name="math" id="math" type="checkbox" />
+            </div>
+            <div class="subselect">
+              <label for="Physics">Physics</label>
+              <input name="Physics" id="Physics" type="checkbox" />
+            </div>
+            <div class="subselect">
+              <label for="Eng">English</label>
+              <input name="Eng" id="Eng" type="checkbox" />
+            </div>
+            <div class="subselect">
+              <label for="IT">IT</label>
+              <input name="IT" id="IT" type="checkbox" />
+            </div>
+          </div>
+          <div class="buttons">
+            <button class="submit" type="submit">Create</button>
+            <button class="Cancel" type="button">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
 </html>

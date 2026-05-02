@@ -1,0 +1,51 @@
+.overlay {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  background-color: rgba(158, 158, 158, 0.726);
+  top: 0;
+  left: 0;
+  & .modal {
+    background-color: #147a5c;
+    width: 400px;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    box-shadow: 7px 7px 14px black;
+    padding: 20px;
+    padding-top: 0;
+    // padding-bottom: 10px;
+    border-radius: 12px;
+    & h2 {
+      color: rgb(240, 233, 141);
+    }
+    & label {
+      color: rgb(240, 233, 141);
+    }
+    & input {
+      border-radius: 10px;
+    }
+    & ::placeholder {
+      color: rgb(113, 223, 250);
+    }
+    & :focus {
+      outline: 2px solid rgb(59, 94, 252);
+    }
+
+    & .subjects {
+      margin-bottom: 10px;
+    }
+    & .buttons {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 0;
+      padding-top: 10px;
+    }
+  }
+}
+
+.closed {
+  display: none;
+}
